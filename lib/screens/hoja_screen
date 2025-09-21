@@ -1,0 +1,118 @@
+import 'package:flutter/material.dart';
+
+class HojaScreen extends StatelessWidget {
+  static const name = 'hoja_screen';
+  const HojaScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Mi Hoja de Vida"),
+        centerTitle: true,
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          // Foto + Nombre + Cargo
+          Column(
+            children: const [
+              CircleAvatar(
+                radius: 50,
+                backgroundImage: AssetImage("assets/descarga.jpeg"), // tu foto
+              ),
+              SizedBox(height: 10),
+              Text(
+                "Luis Felipe Osorio Cardona",
+                style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+              ),
+              Text(
+                "Estudiante Universitario",
+                style: TextStyle(fontSize: 16, color: Colors.grey),
+              ),
+            ],
+          ),
+          const SizedBox(height: 20),
+
+          
+          const Text(
+            "Sobre mí",
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 6),
+          const Text(
+            "soy Felipe Osorio cardona tengo 19 años naci el 22 de septiembre de 2006 en Apartado Antioquia vive en el barrio Alfonso Lopez con mi madre y mi abuela actualmente curso el sexto semeste de la carrera ingenieria en desarrollo de sotfware en el tecnologico de antioquia me gusta mucho el deporte  .",
+          ),
+          const SizedBox(height: 20),
+
+          
+          const Text(
+            "Estudios",
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 6),
+          const ListTile(
+            title: Text("Bachiller - San Fransisco de Asis"),
+            subtitle: Text("Estudiante graduado del colegio san francisco."),
+          ),
+          const ListTile(
+            title: Text("Universitario - Tecnologico de Antioquia"),
+            subtitle: Text("cursando el sexto semestre de ingenieria en desarrollo de software."),
+          ),
+          const SizedBox(height: 20),
+
+          
+          const Text(
+            "Datos personales",
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 6),
+          const ListTile(
+            title: Text("Documento"),
+            subtitle: Text("1027957507"),
+          ),
+          const ListTile(
+            title: Text("correo electronico"),
+            subtitle: Text("Osoriocardona075@gmail.com"),
+          ),
+          const ListTile(
+            title: Text("numero de  telefono"),
+            subtitle: Text("304 4767971"),
+          ),
+          const ListTile(
+            title: Text("Direccion"),
+            subtitle: Text("Apartado, Antioquia"),
+          ),
+          
+          const SizedBox(height: 20),
+
+          // Habilidades
+          const Text(
+            "Habilidades",
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 8,
+            children: [
+              Chip(label: Text("basquetbol")),
+              Chip(label: Text("python")),
+              Chip(label: Text("SQL Server")),
+              Chip(label: Text("desarrollo web")),
+            ],
+          ),
+          const SizedBox(height: 20),
+
+          // Idiomas
+          const Text(
+            "Idiomas",
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 6),
+          const Text("Español: Nativo"),
+          const Text("Inglés: Intermedio"),
+        ],
+      ),
+    );
+  }
+}
